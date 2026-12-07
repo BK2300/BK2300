@@ -1,20 +1,15 @@
-## Hi there 👋
+## Hi, I'm Babak 👋
 
-## This portefolio is under reconstrution... Bare over with me if you see weird or wrong stuff💀
+🤖 Machine Learning · 💡 Digital Innovation · 🏦 Fintech
 
+I build data and machine learning solutions that start with the business problem, not the model. 🎯 Good digital innovation starts with strategy: understand the decision, find the right data, then build something people actually use.
 
-________________________________________________________________________
-- 🔭 I’m currently not working, because im mostly studying. With an ultimative goal of becoming a Data Scientist, with a specialization in ML.
+My focus is fintech 💸, where machine learning can make financial services faster, safer and easier to understand.
 
-- Goals after my studies?📚🧑‍🎓
-Hopefully working for a giant consultent company or and bank, to really work with big scale companies
-
-- Background?
-Shortly said: Economics. Transitioning to tech
-  (College) economics and language --> (Academics) economics and hospitality management --> (Bachelor) Business management, with focus on entrepreneurship --> (MSc) data science
-
-- Done with learning?
-HELL NO! Ive quit gaming completly and found out a new satisfaction with learning new stuff. After getting the basics done, from my data science masters. Im going deeper into Deep-learning, NLP & Computer vision. 🤖💸🏦
-
-- Where do I see myself in 10years?🔮
-Starting up my own predictive analysis agency and having a couple of investment bankers as my main clients
+🧰 What I work with
+* 🧠 Machine learning and deep learning: predictive models and neural networks, from prototype to working product
+* 💬 Natural language processing: teaching machines to read documents so humans don't have to
+* 👁️ Computer vision: image recognition with convolutional neural networks
+* 🔧 Data engineering: ETL pipelines that turn messy raw data into something analysis-ready
+* 📊 Data analysis: turning numbers into clear, decision-ready insight
+* 🤝 Business development and consulting: framing the problem, building the case and connecting data work to strategy
