@@ -13,3 +13,5 @@ My focus is fintech 💸, where machine learning can make financial services fas
 * 🔧 Data engineering: ETL pipelines that turn messy raw data into something analysis-ready
 * 📊 Data analysis: turning numbers into clear, decision-ready insight
 * 🤝 Business development and consulting: framing the problem, building the case and connecting data work to strategy
+
+<div style="width:100%;height:0;padding-bottom:100%;position:relative;"><iframe src="https://giphy.com/embed/92cu6TfCZDVRBkmmDu" width="100%" height="100%" style="position:absolute" frameBorder="0" class="giphy-embed" allowFullScreen></iframe></div><p><a href="https://giphy.com/gifs/got-milk-similarweb-data-92cu6TfCZDVRBkmmDu">via GIPHY</a></p>
